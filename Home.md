@@ -4,4 +4,4 @@ Welcome to the cse110-sp21-group11 wiki!
 <br>
 [CI/CD Pipeline Phase 1 diagram](./CI:CD%20Pipeline%20Phase%201%20flowchart.png)
 <br>
-### [Pipeline Demonstration](./CICD%20Pipeline%20Phase%201%20Demonstration.mp4)
+[Pipeline Demonstration](./CICD%20Pipeline%20Phase%201%20Demonstration.mp4)
