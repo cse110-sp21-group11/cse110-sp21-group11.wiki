@@ -6,4 +6,4 @@ Welcome to the cse110-sp21-group11 wiki!
 <br>
 [Pipeline Demonstration](./CICD%20Pipeline%20Phase%201%20Demonstration.mp4)
 <br>
-[CI/CD Pipeline Phase 2 report](.phase1.md)
+[CI/CD Pipeline Phase 2 report](./phase1.md)
